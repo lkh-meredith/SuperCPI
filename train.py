@@ -89,7 +89,7 @@ def extend_cfg(cfg):
     cfg.TRAINER.SUPERCPI.N_CTX = 2  # number of visual context vectors (4,8)
     cfg.TRAINER.SUPERCPI.CTX_INIT = "a photo of a" #"a photo of a"  # initialization words
     cfg.TRAINER.SUPERCPI.PREC = "fp16"  # fp16, fp32, amp
-    cfg.TRAINER.SUPERCPI.FUSION_DEPTH = None # -1-11, minimum 0, for 1 it will act as shallow MaPLe (J=1). -1 denote VL-independent
+    cfg.TRAINER.SUPERCPI.FUSION_DEPTH = None # -1-11. -1 denote VL-independent
     cfg.TRAINER.SUPERCPI.SEARCH = False
     cfg.TRAINER.SUPERCPI.WARMUP_SEARCH_EPOCH = 1
     cfg.DATASET.SUBSAMPLE_CLASSES = "all"  # all, base or new
