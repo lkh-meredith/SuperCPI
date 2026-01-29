@@ -20,8 +20,8 @@ SEARCH=True
 WARMUP_SEARCH_EPOCH=1
 for SEED in 1 2 3
 do
-    DIR=./output/${TRAINER}/few_shots/${DATASET}/${SHOTS}shots/seed${SEED}/
-    CUDA_VISIBLE_DEVICES=0 python ./train_surper.py \
+    DIR=./output/${TRAINER}/${DATASET}/${SHOTS}shots/seed${SEED}/
+    CUDA_VISIBLE_DEVICES=0 python ./train.py \
     --root ${DATA} \
     --seed ${SEED} \
     --trainer ${TRAINER} \
